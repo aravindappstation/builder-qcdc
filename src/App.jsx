@@ -1,6 +1,7 @@
 import { useState, useEffect, useRef } from 'react'
 import Loader from './pages/Loader'
 import Home from './pages/Home'
+import AboutUs from './pages/AboutUs'
 import Events from './pages/Events'
 import CareerGuidance from './pages/CareerGuidance'
 import Publications from './pages/Publications'
@@ -51,7 +52,7 @@ function App() {
   return (
     <div className="relative">
       {/* Fixed NavBar */}
-      <header className="fixed top-0 left-0 right-0 z-50 transition-colors duration-300">
+      <header className="fixed top-0 left-0 right-0 z-50">
         <NavBar variant={navVariant} />
       </header>
 
@@ -59,6 +60,10 @@ function App() {
       <main>
         <section id="home" ref={homeRef}>
           <Home />
+        </section>
+
+        <section id="about-us">
+          <AboutUs />
         </section>
 
         <section id="events" className="min-h-screen">
