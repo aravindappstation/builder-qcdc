@@ -1,0 +1,8 @@
+<svg preserveAspectRatio="none" width="100%" height="100%" overflow="visible" style="display: block;" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Arrow Left">
+<foreignObject x="-2.01758" y="-1.13389" width="23.5178" height="22.2678"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(2px);clip-path:url(#bgblur_0_3212_5880_clip_path);height:100%;width:100%"></div></foreignObject><path id="icon" data-figma-bg-blur-radius="4" fill-rule="evenodd" clip-rule="evenodd" d="M6.76796 8.74999H17.5002V11.25H6.76796L10.8841 15.3661L9.11631 17.1339L1.98242 9.99999L9.11631 2.86611L10.8841 4.63388L6.76796 8.74999Z" fill="var(--fill-0, #999999)"/>
+</g>
+<defs>
+<clipPath id="bgblur_0_3212_5880_clip_path" transform="translate(2.01758 1.13389)"><path fill-rule="evenodd" clip-rule="evenodd" d="M6.76796 8.74999H17.5002V11.25H6.76796L10.8841 15.3661L9.11631 17.1339L1.98242 9.99999L9.11631 2.86611L10.8841 4.63388L6.76796 8.74999Z"/>
+</clipPath></defs>
+</svg>
